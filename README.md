@@ -15,13 +15,14 @@ The React Compiler is not enabled on this template because of its impact on dev 
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
 
-## OpenWeather API setup
+## Weather data setup
 
-Create a `.env` file in the project root with your OpenWeather API key:
+This project uses Open-Meteo for weather and geocoding data, so no API key is required.
 
-```env
-VITE_API_KEY=your_openweather_api_key
-VITE_API_URL=https://api.openweathermap.org
+Just run the dev server:
+
+```bash
+npm run dev
 ```
 
-Then restart the dev server so Vite loads the updated variables.
+and search for a city directly.

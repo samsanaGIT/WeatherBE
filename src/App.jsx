@@ -43,7 +43,7 @@ function App() {
   return (
     <div className="app-shell">
       <div className="app-card">
-        <h1 className="app-title">Weather Dashboard</h1>
+        <h1 className="app-title">Weather Bee</h1>
 
         <SearchBar onSearch={handleSearch} isLoading={isLoading} />
 

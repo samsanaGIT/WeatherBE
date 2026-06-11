@@ -3,16 +3,14 @@ export function ForecastList({ daily }) {
 
   return (
     <div className="forecast-section">
-      <h3 className="forecast-title">7-Day Forecast</h3>
+      <h3 className="forecast-title">Forecast</h3>
       <div className="forecast-grid">
         {daily.map((day) => (
           <div key={day.dt} className="forecast-card">
             <div className="forecast-day">{formatDay(day.dt)}</div>
-            <img
-              src={`https://openweathermap.org/img/wn/${day.weather[0].icon}@2x.png`}
-              alt={day.weather[0].description}
-              className="forecast-icon"
-            />
+            <div className="forecast-icon" role="img" aria-label={day.weather[0].description}>
+              {day.weather[0].icon}
+            </div>
             <div className="forecast-values">
               <span>{Math.round(day.temp.day)}°C</span>
               <span>{day.weather[0].main}</span>

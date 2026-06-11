@@ -9,11 +9,9 @@ export function WeatherCard({ data }) {
           <h2>{data.location.name}</h2>
           <p>{weatherCondition.main}</p>
         </div>
-        <img
-          src={`https://openweathermap.org/img/wn/${weatherCondition.icon}@2x.png`}
-          alt={weatherCondition.description}
-          className="weather-icon"
-        />
+        <div className="weather-icon" role="img" aria-label={weatherCondition.description}>
+          {weatherCondition.icon}
+        </div>
       </div>
       <div className="weather-card-grid">
         <div className="weather-temp">
